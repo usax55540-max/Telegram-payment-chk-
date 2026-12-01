@@ -1,4 +1,0 @@
-pyTelegramBotAPI
-qrcode[pil]
-flask
-requests
